@@ -1,5 +1,5 @@
 schema_version: 1
-generated: '2027-01-02T06:42:25.914Z'
+generated: '2027-01-02T08:32:15.029Z'
 source: https://raw.githubusercontent.com/Kohaku-Lab/TerrariumMarket/main/registry.yaml
 maintainers:
   - github: Kohaku-Blueleaf
@@ -73,6 +73,23 @@ packages:
         commit: c8bb2d91a10e1933b083a9b7c025f8c52a4783a5
         released: '2026-12-01'
         notes: 'First release: AgyCreature, an external creature whose loop is agy (via agy acp). KT tools and sub-agents reach agy through an MCP bridge, KT plugins gate agy''s own tools through a hook, approvals use KT''s dialogs, and triggers, steering, interrupt and resume work. Thought level, mode and sandbox are model variants. Includes a settings section and an agy creatures tab. Needs agy 1.5.0 or newer and KohakuTerrarium 2.2.5 or newer.'
+  - name: kt-annotate
+    repo: https://github.com/1756141021/kt-annotate
+    description: Pure-frontend inline text selection quoting for KohakuTerrarium 3 with minimal unique smart anchors, customizable quick-action chips, and direct caret insertion into the same-column chat composer.
+    tags:
+      - chat
+      - quote
+      - ui
+    author: '1756141021'
+    license: MIT
+    homepage: https://github.com/1756141021/kt-annotate
+    framework: '>=3.0.2,<4'
+    versions:
+      - tag: v0.3.2
+        commit: 60840803896a1e95fd79a08fa0b758f5ff985d6c
+        released: '2027-01-01'
+        framework: '>=3.0.2,<4'
+        notes: 'Initial public release: pure-frontend chat selection floating toolbar with quote and customizable quick-action chips, minimal unique smart anchor disambiguation, accurate multi-line and zoom-aware positioning, direct caret insertion into the same-column composer, and Settings UI for format and preset management.'
   - name: kt-biome
     repo: https://github.com/Kohaku-Lab/kt-biome
     description: Official creatures, graph recipes, plugins, tools, and skills with bounded explore/critic task helpers
