@@ -6,6 +6,10 @@ author: "1756141021"
 license: Apache-2.0
 framework: ">=3.0.0,<4.0.0"
 versions:
+  - tag: v0.1.2
+    commit: 0d15eac4304d9113da4cd6fc0d56a7d3c2bcdb7d
+    released: "2027-01-02"
+    notes: "Use Pi native auto-retry without replaying prompts or emitting invalid retry activities; commit assistant text only on successful completion so failed partial output is never merged into retried replies."
   - tag: v0.1.0
     commit: 676c91f6c0e7e21ff2a0484ba6b5de1117496bc0
     released: "2026-12-30"
