@@ -1,5 +1,5 @@
 schema_version: 1
-generated: '2027-01-02T11:01:44.507Z'
+generated: '2027-01-02T11:25:56.417Z'
 source: https://raw.githubusercontent.com/Kohaku-Lab/TerrariumMarket/main/registry.yaml
 maintainers:
   - github: Kohaku-Blueleaf
@@ -36,6 +36,11 @@ packages:
     license: Apache-2.0
     framework: '>=2.2.5,<3.0.0'
     versions:
+      - tag: v0.1.10
+        commit: bc1f1e3f90588efebe8f712929f78691597c9406
+        released: '2027-01-02'
+        framework: '>=2.2.5,<4.0.0'
+        notes: 'What you chose in agy about usage reports (Enable Telemetry in its /config) holds for creatures too. Until 0.1.9 kt-agy started agy with --disable-telemetry, and agy then switches that choice off for the Google account itself: look there whether it is as you want it. All creatures of a computer now have the installation id of your own agy instead of one each.'
       - tag: v0.1.9
         commit: 4265602030c3ecf8807d01394ec2f3bb3db26827
         released: '2027-01-02'
