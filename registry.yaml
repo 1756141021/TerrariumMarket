@@ -1,5 +1,5 @@
 schema_version: 1
-generated: '2027-01-02T11:26:08.057Z'
+generated: '2027-01-02T12:33:24.948Z'
 source: https://raw.githubusercontent.com/Kohaku-Lab/TerrariumMarket/main/registry.yaml
 maintainers:
   - github: Kohaku-Blueleaf
@@ -95,6 +95,11 @@ packages:
     homepage: https://github.com/1756141021/kt-annotate
     framework: '>=3.0.2,<4'
     versions:
+      - tag: v0.3.3
+        commit: 284c1bb72256f7e77bfa958a376ec6f49ba579ce
+        released: '2027-01-02'
+        framework: '>=3.0.2,<4'
+        notes: Support all six KohakuTerrarium UI locales (English, Simplified and Traditional Chinese, Japanese, Korean, German); keep long-selection toolbar visible and in viewport; exclude code-block headers and deduplicate KaTeX in quotes; cancel pending animation frames on close.
       - tag: v0.3.2
         commit: 60840803896a1e95fd79a08fa0b758f5ff985d6c
         released: '2027-01-01'
@@ -335,6 +340,10 @@ packages:
     license: Apache-2.0
     framework: '>=3.0.0,<4.0.0'
     versions:
+      - tag: v0.1.2
+        commit: 0d15eac4304d9113da4cd6fc0d56a7d3c2bcdb7d
+        released: '2027-01-02'
+        notes: Use Pi native auto-retry without replaying prompts or emitting invalid retry activities; commit assistant text only on successful completion so failed partial output is never merged into retried replies.
       - tag: v0.1.0
         commit: 676c91f6c0e7e21ff2a0484ba6b5de1117496bc0
         released: '2026-12-30'
