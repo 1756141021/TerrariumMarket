@@ -1,12 +1,12 @@
 schema_version: 1
-generated: '2026-12-31T06:03:42.093Z'
+generated: '2027-01-02T03:58:28.547Z'
 source: https://raw.githubusercontent.com/Kohaku-Lab/TerrariumMarket/main/registry.yaml
 maintainers:
   - github: Kohaku-Blueleaf
 packages:
   - name: kohaku-feishu-bot
     repo: https://github.com/172908710/kohaku-feishu-bot
-    description: Put creatures into Feishu private and group chats, one creature per conversation, locked to three chat tools. Reads and draws pictures, set up in five steps on a settings page (Chinese UI).
+    description: One creature per Feishu private or group chat, locked to its own Feishu tools. Reads and draws pictures, works on a person's own documents with their consent. Five-step settings page (Chinese UI).
     tags:
       - creatures
       - plugins
@@ -18,6 +18,9 @@ packages:
     license: Apache-2.0
     framework: '>=3.0.0,<4.0.0'
     versions:
+      - tag: v0.3.4
+        released: '2027-01-01'
+        notes: 'Feishu documents: in a private chat the creature can find, read and propose changes to the person''s own docs, wiki pages, sheets and bases, after that person allowed it. Each change is made only after they answer 确认修改. Needs 11 more permissions in the Feishu console. Shorter settings page; people and groups are small tiles. Up to 20 pictures are read at once.'
       - tag: v0.3.3
         released: '2026-12-28'
         notes: 'First listed version: long connection to Feishu without a public address, feishu_feed trigger, feishu_send / feishu_history / feishu_draw tools, a router that gives every conversation its own creature, a guard and a sandbox that cannot be switched off, settings page. A picture the bot draws is shown in the chat on KohakuTerrarium''s page. Pictures are opened only as PNG, JPEG, WEBP or GIF.'
@@ -70,21 +73,6 @@ packages:
         commit: c8bb2d91a10e1933b083a9b7c025f8c52a4783a5
         released: '2026-12-01'
         notes: 'First release: AgyCreature, an external creature whose loop is agy (via agy acp). KT tools and sub-agents reach agy through an MCP bridge, KT plugins gate agy''s own tools through a hook, approvals use KT''s dialogs, and triggers, steering, interrupt and resume work. Thought level, mode and sandbox are model variants. Includes a settings section and an agy creatures tab. Needs agy 1.5.0 or newer and KohakuTerrarium 2.2.5 or newer.'
-  - name: kt-annotate
-    repo: https://github.com/1756141021/kt-annotate
-    description: Pure-frontend inline text selection quoting for KohakuTerrarium 3 with minimal unique smart anchors, customizable quick-action chips, and direct caret insertion into the same-column chat composer.
-    tags:
-      - chat
-      - quote
-      - ui
-    author: '1756141021'
-    license: MIT
-    framework: '>=3.0.2,<4'
-    versions:
-      - tag: v0.3.2
-        commit: 60840803896a1e95fd79a08fa0b758f5ff985d6c
-        released: '2027-01-01'
-        notes: 'Initial public release: pure-frontend chat selection floating toolbar with quote and customizable quick-action chips, minimal unique smart anchor disambiguation, accurate multi-line and zoom-aware positioning, direct caret insertion into the same-column composer, and Settings UI for format and preset management.'
   - name: kt-biome
     repo: https://github.com/Kohaku-Lab/kt-biome
     description: Official creatures, graph recipes, plugins, tools, and skills with bounded explore/critic task helpers
