@@ -1,11 +1,14 @@
 name: kohaku-feishu-bot
 repo: https://github.com/172908710/kohaku-feishu-bot
-description: Put creatures into Feishu private and group chats, one creature per conversation, locked to three chat tools. Reads and draws pictures, set up in five steps on a settings page (Chinese UI).
+description: One creature per Feishu private or group chat, locked to its own Feishu tools. Reads and draws pictures, works on a person's own documents with their consent. Five-step settings page (Chinese UI).
 tags: [creatures, plugins, tools, feishu, chat-bot, ui-extension]
 author: "172908710"
 license: Apache-2.0
 framework: ">=3.0.0,<4.0.0"
 versions:
+  - tag: v0.3.4
+    released: "2027-01-01"
+    notes: "Feishu documents: in a private chat the creature can find, read and propose changes to the person's own docs, wiki pages, sheets and bases, after that person allowed it. Each change is made only after they answer 确认修改. Needs 11 more permissions in the Feishu console. Shorter settings page; people and groups are small tiles. Up to 20 pictures are read at once."
   - tag: v0.3.3
     released: "2026-12-28"
     notes: "First listed version: long connection to Feishu without a public address, feishu_feed trigger, feishu_send / feishu_history / feishu_draw tools, a router that gives every conversation its own creature, a guard and a sandbox that cannot be switched off, settings page. A picture the bot draws is shown in the chat on KohakuTerrarium's page. Pictures are opened only as PNG, JPEG, WEBP or GIF."

@@ -29,17 +29,22 @@ model, start the router.
 - `feishu_feed` delivers new chat to the creature, `feishu_send` answers (text, quotes, @-mentions,
   pictures), `feishu_history` reads earlier chat of the same conversation.
 - `feishu_draw` draws a picture or edits one that was sent in the chat, through the image endpoint of
-  the model's provider. It is on by default and can be switched off on the settings page. There is no
+  the model's provider. It is on by default; the documentation tells how to switch it off. There is no
   limit on the number of pictures: everyone who can use the bot can have it draw, on the owner's
   model quota.
+- In private chats, `feishu_docs_find`, `feishu_docs_read` and `feishu_docs_change` work on the
+  person's own Feishu documents, wiki pages, sheets and bases (since 0.3.4, on by default). They need
+  11 more permissions of the app and the consent of each person, given by sending 文档授权. The
+  creature can only propose a change: it is made after the person answers 确认修改. Nothing is deleted.
+  What is read goes to the model and stays in the creature's conversation on the owner's computer.
 - In private chats, 停 stops the running answer and 新对话 starts over.
 
 ## Safety
 
 People in Feishu steer the creature, so it must not reach the computer it runs on.
 
-- `feishu_guard` leaves only the three Feishu tools. Files, commands, web, MCP, sub-agents, group and
-  Drive tools are hidden and refused.
+- `feishu_guard` leaves only the Feishu tools named above. Files, commands, web, MCP, sub-agents,
+  group and Drive tools are hidden and refused.
 - KohakuTerrarium's sandbox in its strictest profile (`PURE`) is a second layer behind it.
 - Neither can be switched off from the interface, a config or a restored session. A creature that
   cannot be locked gets no Feishu messages, and the settings page says why.
@@ -47,7 +52,8 @@ People in Feishu steer the creature, so it must not reach the computer it runs o
 
 Everyone who can find the bot in Feishu can use it, and uses the owner's model quota. Limit this with
 the app's availability range in the Feishu console, or remove people and groups on the settings page.
-Chat records and the App Secret are stored on the computer unencrypted.
+Chat records and the App Secret are stored on the computer unencrypted; the access people give to
+their documents is stored encrypted.
 
 ## Limits
 
