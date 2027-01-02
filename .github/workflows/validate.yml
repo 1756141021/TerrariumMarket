@@ -4,6 +4,7 @@
 #   * registry.yaml can be built from entries/*/entry.yaml; the PR need
 #     not contain it, build-index.yml commits it after the merge
 #     (folder name == name field, YAML parses, no schema violations)
+#   * What the PR adds to registry.yaml is in an entry as well
 #   * Every entry.yaml passes the JSON Schema
 #   * SPDX license identifiers are recognised
 #   * version[].tag exists in the source repo and the commit hash
@@ -30,6 +31,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
 
       - uses: actions/setup-node@v4
         with:
@@ -40,7 +43,13 @@ jobs:
         run: npm ci
 
       - name: Build registry.yaml from the entries
-        run: node scripts/build_index.mjs
+        run: |
+          git show HEAD^1:registry.yaml > "$RUNNER_TEMP/before.yaml"
+          cp registry.yaml "$RUNNER_TEMP/proposed.yaml"
+          node scripts/build_index.mjs
+
+      - name: Nothing stands in registry.yaml alone
+        run: node scripts/check_registry.mjs "$RUNNER_TEMP/before.yaml" "$RUNNER_TEMP/proposed.yaml" registry.yaml
 
       - name: Validate each entry against entry.schema.json
         run: |
